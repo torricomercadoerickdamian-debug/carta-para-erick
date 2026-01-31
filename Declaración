@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Para Erick 💙</title>
+
+    <style>
+        body {
+            background: linear-gradient(135deg, #1f1c2c, #928dab);
+            font-family: "Georgia", serif;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            margin: 0;
+            padding: 20px;
+        }
+
+        .carta {
+            background: #ffffff;
+            padding: 35px;
+            border-radius: 18px;
+            max-width: 700px;
+            box-shadow: 0 15px 30px rgba(0,0,0,0.25);
+            animation: aparecer 1.5s ease;
+        }
+
+        @keyframes aparecer {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        h1 {
+            text-align: center;
+            color: #3a3a5a;
+        }
+
+        p {
+            font-size: 18px;
+            line-height: 1.7;
+            color: #333;
+            margin-bottom: 16px;
+        }
+
+        .firma {
+            margin-top: 30px;
+            text-align: right;
+            font-style: italic;
+        }
+
+        .botones {
+            text-align: center;
+            margin-top: 35px;
+        }
+
+        button {
+            padding: 12px 25px;
+            font-size: 17px;
+            border: none;
+            border-radius: 12px;
+            cursor: pointer;
+            margin: 10px;
+        }
+
+        #si {
+            background-color: #5a4fcf;
+            color: white;
+        }
+
+        #no {
+            background-color: #ccc;
+        }
+    </style>
+</head>
+<body>
+
+<div class="carta">
+    <h1>Para ti, Erick 💙</h1>
+
+    <p>
+        No soy alguien de cursilerías, la verdad nunca lo fui.  
+        Pero contigo… algo cambió.
+    </p>
+
+    <p>
+        Me encariñé contigo de una forma que no supe cómo explicar al inicio,  
+        pero hoy sé que realmente me importas.  
+        Tal vez no siempre se me note, pero me interesa tu día,  
+        si comiste, si saliste, si hiciste algo o no.  
+        Me intriga saber más de ti: tus aficiones, tus sueños, tus metas, tus gustos.
+    </p>
+
+    <p>
+        Pero, sobre todo, me importan tus sentimientos.  
+        No sabes lo privilegiado que me siento al saber que alguien como tú  
+        puede llegar a quererme.  
+        Alguien tan maravilloso, con un corazón tan hermoso.
+    </p>
+
+    <p>
+        Me siento afortunado, porque eres eso que siempre anhelé y deseé,  
+        pero que con el tiempo pensé que solo existía en cuentos.  
+        ¿Qué tanta suerte debí tener para que llegaras a mi vida?  
+        Agradezco profundamente a la vida por cruzarte en mi camino.
+    </p>
+
+    <p>
+        Te aprecio muchísimo, te estimo demasiado.  
+        Y si me preguntaras mil veces si te quiero,  
+        te respondería un millón de veces que sí… y mucho.
+    </p>
+
+    <p>
+        Eres lo mejor que me pudo pasar, cariño.  
+        Y algo tan valioso como tú merece el mayor de los cuidados.
+    </p>
+
+    <p>
+        Perdón si alguna vez te hice sentir mal.  
+        Perdón por no saber expresar siempre lo que siento,  
+        por el caos que a veces soy.  
+        Pero estoy más que dispuesto a mejorar,  
+        porque quererte se siente tan bien…  
+        como si fueras mi medicina contra todo lo malo.
+    </p>
+
+    <p>
+        Contigo me siento invencible,  
+        y aun en mis momentos de debilidad,  
+        sigues siendo mi lugar seguro.
+    </p>
+
+    <p>
+        No olvides nunca que cada día me enamoro más de ti.  
+        Que tienes un corazón inigualable,  
+        algo tan escaso en esta sociedad.
+    </p>
+
+    <p>
+        Eres importante, valioso, único,  
+        y siempre te admiraré por eso.
+    </p>
+
+    <p>
+        Gracias por estar conmigo en los momentos difíciles,  
+        jamás lo olvidaré.  
+        Eres mi parte favorita del día.  
+        Me encanta tu humor, tu forma de ver el mundo,  
+        tu personalidad, tu esencia…  
+        simplemente me dejas fascinado.
+    </p>
+
+    <p>
+        Sigo aprendiendo sobre el amor,  
+        sobre cómo ser un buen future boyfriend,  
+        pero tú te mereces lo mejor  
+        y quiero ser yo quien te lo dé.
+    </p>
+
+    <p>
+        Tu existencia le hace tanto bien a la mía.  
+        ¿Para qué querer riquezas de afuera  
+        si tengo algo invaluable aquí?
+    </p>
+
+    <p>
+        Coincidimos hace un mes,  
+        y estoy seguro de que mi final de 2025  
+        y el inicio de 2026  
+        fueron maravillosos a tu lado.  
+        Y tengo la certeza de que seguirá siendo así,  
+        porque quiero compartir mi vida contigo  
+        y que tú sigas formando parte de la mía.
+    </p>
+
+    <p>
+        Eras, eres y serás  
+        lo mejor que me pasó,  
+        lo mejor que me pasa  
+        y lo mejor que me pasará.
+    </p>
+
+    <div class="firma">
+        <p>Con todo mi cariño,</p>
+        <p><strong>Ojitos lindos 💙</strong></p>
+    </div>
+
+    <div class="botones">
+        <p><strong>Y ahora solo quiero preguntarte algo…</strong></p>
+        <button id="si" onclick="respuestaSi()">¿Quieres ser mi novio? 💙</button>
+        <button id="no" onclick="respuestaNo()">Prefiero hablarlo 🙈</button>
+    </div>
+</div>
+
+<script>
+    function respuestaSi() {
+        document.querySelector('.carta').innerHTML = `
+            <h1>🥹💙</h1>
+            <p style="font-size:20px; text-align:center;">
+                Gracias por elegir quedarte.<br><br>
+                Prometo cuidarte, respetarte y quererte<br>
+                con la honestidad que mereces.<br><br>
+                Esto apenas comienza ✨
+            </p>
+            <p style="text-align:right; font-style:italic;">
+                — Ojitos lindos
+            </p>
+        `;
+    }
+
+    function respuestaNo() {
+        alert("Gracias por leerlo 💙 Lo importante es que sepas lo mucho que significas para mí.");
+    }
+</script>
+
+</body>
+</html>
